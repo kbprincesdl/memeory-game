@@ -1,0 +1,6 @@
+{
+  "name": "Serial Recall",
+  "description": "A clean retro memory test game that presents 15 random words at 5-second intervals and charts your serial position recall curve across first, middle, and last words.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
